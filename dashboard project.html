@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        body {
+            font-family: 'Arial', 'Times New Roman', Times, serif;
+            margin: 0;
+            padding: 0;
+            background: #051b33;
+        }
+
+        /* Navigation bar styles */
+        nav {
+            background-color: #333;
+            overflow: hidden;
+            display: flex;
+            justify-content: space-between; /* Add this line to center the content */
+            align-items: center; /* Add this line to center the content */
+            font-weight: bold;
+            font-size: 20px;
+        }
+
+        #logo {
+            display: flex;
+            align-items: center;
+            padding: 15px;
+        }
+
+        #logo img {
+            height: 30px; /* Adjust the height as needed */
+            margin-right: 10px;
+        }
+
+        ul {
+            list-style-type: none;
+            margin: 0;
+            padding: 0;
+            overflow: hidden;
+        }
+
+        li {
+            float: right;
+        }
+
+        li a, .dropdown-btn {
+            display: inline-block;
+            color: white;
+            text-align: center;
+            padding: 14px 16px;
+            text-decoration: none;
+        }
+
+        li a:hover, .dropdown:hover .dropdown-btn {
+            background-color: purple;
+        }
+
+        .dropdown {
+            display: inline-block;
+        }
+
+        .dropdown-content {
+            display: none;
+            position: absolute;
+            background-color: #f9f9f9;
+            min-width: 160px;
+            box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.2);
+            z-index: 1;
+        }
+
+        .dropdown-content a {
+            color: black;
+            padding: 12px 16px;
+            display: block;
+            text-align: left;
+        }
+
+        .dropdown-content a:hover {
+            background-color: #f1f1f1;
+        }
+
+        .dropdown:hover .dropdown-content {
+            display: block;
+        }
+
+        /* Left side navigation bar styles */
+        .sidenav {
+    height: 100%; /* Adjust the percentage as needed */
+    width: 200px;
+    position: fixed;
+    z-index: 1;
+    top: 100px;
+    left: 0;
+    background-color: #111;
+    padding-top: 100px;
+    padding-bottom: 20px;
+}
+
+
+        .sidenav a {
+            padding: 8px 8px 8px 32px;
+            text-decoration: none;
+            font-size: 18px;
+            color: #818181;
+            display: block;
+        }
+
+        .sidenav a:hover {
+            color: #f1f1f1;
+        }
+        .searchbar input[type=search] {
+    float: center;
+    padding: 6px;
+    margin-top: 8px;
+    margin-right: 16px;
+    border: none;
+    font-size: 17px;
+}
+.fa{
+    box-sizing: border-box;
+    padding: 10px;
+    width: 42.5px;
+    height: 42.5px;
+    position: absolute;
+    top: 0;
+    right: 0;
+    border-radius: 50%;
+    color: #07051a;
+    text-align: center;
+    font-size: 1.2em;
+    transition: all 1s;
+}
+    </style>
+</head>
+<body>
+
+<!-- Navigation bar -->
+<nav>
+    <div id="logo">
+        <img src="your-logo-image.jpg" alt="Logo">
+        <h3 style="color:white";><span>REPOSITORY</span></h3>
+    </div>
+    <ul>
+        <li><a href="#">Home</a></li>
+        <li><a href="#">About</a></li>
+        <li class="dropdown">
+            <span class="dropdown-btn">Services</span>
+            <div class="dropdown-content">
+                <a href="#">Manage Student</a>
+                <a href="#">Manage Project</a>
+                <a href="login.html">Logout</a>
+            </div>
+        </li>
+    </ul>
+</nav>
+<br>
+  <section>
+     <div class="review" align="center"> 
+      <!--Add the content here-->  
+      <h6 style="color:white">hello...</h6>
+     </div> 
+  </section>
+<!-- Left side navigation bar -->
+<div class="sidenav">
+    <a href="project repository form.html">Add Project</a>
+    <a href="#">Search Project</a>
+</div>
+
+<!-- Main content goes here -->
+
+</body>
+</html>

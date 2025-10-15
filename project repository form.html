@@ -1,0 +1,110 @@
+<!doctype html>
+<html> 
+ <head> 
+  <style>
+  body{
+    background-color: black;
+  }
+  header{
+    background-color: mediumpurple;
+    color: white;
+    padding:5px;
+  }  
+  form {   
+       /* border: 3px solid #f1f1f1;*/  
+        margin-left: 50px;
+        margin-right: 50px;
+ }
+ input[type=text], input[type=number], input[type=date]
+ {   
+        width: 90%;   
+        margin-left: 0px; 
+        padding: 10px 10px;   
+        display: inline-block;   
+        box-sizing: border-box;
+        background-color: black;  
+        color:white;
+ }  
+ button:hover {   
+        opacity: 0.7;   
+    } 
+  .container {   
+        padding: 25px;   
+        background-color: transparent;  
+        margin: 300px;
+        margin-top: 100px;
+        margin-bottom: 100px;
+        border-radius: 20px;
+        border: red;
+        box-shadow: 5px 5px 7px 7px mediumpurple;
+ }
+ .container h3{
+   color: white;
+ }
+ .btn{
+   width: 50%;
+   padding:10px 20px;
+   background-color: mediumpurple;
+   color: white;
+   border-radius: 10px;
+ }
+ </style> 
+ </head> 
+ <body> 
+ <header>
+   <div align="center">
+   <h1><b>Project Repository</b></h1> 
+   </div>
+ </header> 
+ </div> 
+<form>
+<div class="container"> 
+ <label><h3><b>Project Title:</b></h3></label> 
+   <input type="text" name="text" id="t" reguired> 
+   <br>
+  <label><h3><b>Project Domain:</b></h3></label>
+   <select name="Project Domain" id="domain"> 
+   <option value="web based">Web based</option> 
+   <option value="ai ml">Machine learning based</option> 
+   <option value="iot based">IOT based</option>
+   <option value="android app">Android App</option>
+   <option value="blockchain">Blockchain</option>
+   </select>
+   <br><br>
+   <label><h3><b>Group ID:</b></h3>
+   <input type="number" name="code" id="c" reguired> 
+   <br><br> 
+   <label><h3><b>Group leader Name:</b></h3></label> 
+   <input type="text" name="group" id="g" reguired> 
+   <br><br> 
+   <label><h3><b>No.of group members:</b></h3></label> 
+   <input type="number" name="gms" id="gm" reguired> 
+   <br><br> 
+   <label><h3><b>Guide Name:</b></h3></label> 
+   <input type="text" name="text" id="t" reguired> 
+   <br><br><br> 
+   <label><h3><b>Language used:</b></h3></label> 
+  <h3 style="color: white"><input type="checkbox" name="text" id="t" reguired>Java</h3>
+  <h3 style="color: white"><input type="checkbox" name="text1" id="p">Python</h3>
+  <h3 style="color: white"><input type="checkbox" name="text2" id="h">Html,CSS,JS</h3>
+  <h3 style="color: white"><input type="checkbox" name="text3" id="c">C#</h3> 
+  <br>
+   <label><h3><b>Submission Date:</b></h3></label> 
+   <input type="date" name="date" id="d" reguired> 
+   <br><br>
+   <label><h3><b>Description:</b></h3></label> 
+   <input type="text" name="desc" id="de" reguired> 
+   <br><br>
+   <label><h3><b>Achievements</b></h3></label> 
+   <input type="text" name="achieve" id="a" required>
+   <br><br>
+   <label><h3><b>Upload Report File:</b></h3></label> 
+   <input type="file" name="file" id="f" reguired> 
+   <br><br><br><br><br> 
+   <div align="center">
+   <input type="submit" value="Submit" class="btn" onclick=""> 
+   <br><br><br>
+   </form>
+  </div>
+ </body>
+</html>
